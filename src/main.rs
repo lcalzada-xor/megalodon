@@ -24,11 +24,18 @@ fn print_usage(bin: &str) {
     println!("Options:");
     println!("  -h, --help     Muestra esta ayuda");
     println!("  -v, --version  Muestra la versión");
-    println!("  -p, --path  Path ");
+    println!("  -p, --path     Ruta absoluta a la DLL (ej: C:\\ruta\\archivo.dll)");
 }
 
 fn validate_dll_path(dll_path: &str) -> Result<(), String> {
     let path = std::path::Path::new(dll_path);
+
+    if !path.is_absolute() {
+        return Err(
+            "[!] El path de la dll debe ser una ruta absoluta (ej: C:\\ruta\\archivo.dll)."
+                .to_string(),
+        );
+    }
 
     if dll_path.is_empty()
         || !path
