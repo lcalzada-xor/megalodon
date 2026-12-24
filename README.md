@@ -26,7 +26,7 @@
                       ▒▓▓▒░                                            ░░░
                       ░
 
-  MEGALODON v0.1.0 — COM Hijacking Persistence
+  MEGALODON v1.0.0 — COM Hijacking Persistence
 ```
 
 Dynamic COM persistence (HKCU Hijacking) via Windows Scheduled Tasks.
