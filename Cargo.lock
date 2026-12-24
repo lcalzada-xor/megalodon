@@ -314,7 +314,7 @@ dependencies = [
 [[package]]
 name = "zada-xor"
 version = "1.2.2"
-source = "git+https://github.com/lcalzada-xor/zada-xor?branch=main#f1d918e07db9db247ca45569f9474c9df0988d9d"
+source = "git+https://github.com/lcalzada-xor/zada-xor?branch=main#635f1f9ca960b9ea6f1c03a92b5b5e42c7c89f5e"
 dependencies = [
  "chacha20poly1305",
  "rand_core",
